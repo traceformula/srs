@@ -6,7 +6,7 @@ import Review from "./pages/Review";
 
 export default function App() {
   return (
-    <Router basename="/my-srs"> {/* Important for GitHub Pages */}
+    <Router basename="/srs"> {/* Important for GitHub Pages */}
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
